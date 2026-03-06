@@ -1,0 +1,11 @@
+services:
+  - type: background
+    name: ff-squad-bot
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    region: frankfurt
+    plan: free
+
